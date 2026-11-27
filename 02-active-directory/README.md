@@ -272,3 +272,7 @@ Creating 14 users by GUI took around [45] minutes. The scripts took less than [1
 ## Next steps
 
 The next lab builds on this domain by adding network file shares with group-based permissions: [Lab 04: File shares and permissions](../04-file-shares/).
+
+## AI assistance
+
+I used an AI assistant (Claude, by Anthropic) to help me plan these labs, learn and explain concepts, troubleshoot errors and review this write-up. I carried out the lab myself in my own environment, and the screenshots are my own. See the [AI assistance statement](../README.md#ai-assistance) in the main README.
