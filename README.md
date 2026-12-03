@@ -15,17 +15,17 @@ I’ve completed the Google IT Support Professional Certificate (Nov 2026) and I
 
 ## Projects
 
-| #   | Project                                            | Skills                                        | Status      |
-| --- | -------------------------------------------------- | --------------------------------------------- | ----------- |
-| 01  | [Hardware and OS troubleshooting](01-hardware-os/) | PC build and repair, OS install, optimisation | Planned     |
-| 02  | [Active Directory](02-active-directory/)           | Domain controller, OUs, users, Group Policy   | Completed   |
-| 03  | [osTicket helpdesk](03-osticket/)                  | Ticket workflow, SLAs, knowledge base         | Completed   |
-| 04  | [File shares and permissions](04-file-shares/)     | NTFS vs share permissions, mapped drives      | In-progress |
-| 05  | [DNS and DHCP](05-dns-dhcp/)                       | Name resolution, scopes, reservations         | Planned     |
-| 06  | [VPN](06-vpn/)                                     | WireGuard, secure remote access               | Planned     |
-| 07  | [Azure](07-azure/)                                 | VMs, virtual networks, NSGs, cost control     | Planned     |
-| 08  | [Microsoft 365 admin](08-m365/)                    | Users, licences, MFA                          | Planned     |
-| 09  | [Capstone and skills summary](09-capstone/)        | The whole lab, tied together                  | Planned     |
+| #   | Project                                            | Skills                                        | Status    |
+| --- | -------------------------------------------------- | --------------------------------------------- | --------- |
+| 01  | [Hardware and OS troubleshooting](01-hardware-os/) | PC build and repair, OS install, optimisation | Planned   |
+| 02  | [Active Directory](02-active-directory/)           | Domain controller, OUs, users, Group Policy   | Completed |
+| 03  | [osTicket helpdesk](03-osticket/)                  | Ticket workflow, SLAs, knowledge base         | Completed |
+| 04  | [File shares and permissions](04-file-shares/)     | NTFS vs share permissions, mapped drives      | Completed |
+| 05  | [DNS and DHCP](05-dns-dhcp/)                       | Name resolution, scopes, reservations         | Planned   |
+| 06  | [VPN](06-vpn/)                                     | WireGuard, secure remote access               | Planned   |
+| 07  | [Azure](07-azure/)                                 | VMs, virtual networks, NSGs, cost control     | Planned   |
+| 08  | [Microsoft 365 admin](08-m365/)                    | Users, licences, MFA                          | Planned   |
+| 09  | [Capstone and skills summary](09-capstone/)        | The whole lab, tied together                  | Planned   |
 
 ## Recommended build order
 01, 02, 03, 04, 05, 06, 07, 08, 09. Folder numbers follow this order.
